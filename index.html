@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Those Feels from The Ville – A.D.B</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      color: #fff;
+      text-align: center;
+      background: url('https://f4.bcbits.com/img/a2847424519_10.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    .overlay {
+      background-color: rgba(0, 0, 0, 0.65);
+      padding: 40px 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      animation: fadeIn 2s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 2.8em;
+      margin-bottom: 15px;
+      letter-spacing: 1px;
+    }
+
+    p.description {
+      max-width: 700px;
+      font-size: 1.2em;
+      margin-bottom: 30px;
+      line-height: 1.7;
+    }
+
+    .bandcamp-widget {
+      margin-bottom: 30px;
+    }
+
+    .download-button {
+      background-color: #0687f5;
+      color: #fff;
+      padding: 15px 30px;
+      font-size: 1em;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .download-button:hover {
+      background-color: #0564b3;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2em;
+      }
+      p.description {
+        font-size: 1em;
+        padding: 0 10px;
+      }
+      iframe {
+        width: 100%;
+        height: 400px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <h1>Those Feels from The Ville</h1>
+    <p class="description">
+      This ain’t just an album—it’s a journey through love, loss, growth, and grit. A.D.B brings raw emotion and Southern soul to every track, blending 90s R&B and hip-hop with real-life reflections. Built from nothing but heart and hustle, this is for anyone who’s ever felt too much and said too little. <strong>Pre-order now</strong> and be the first to feel it when it drops August 16th. Tap in, support, and ride with the movement.
+    </p>
+    <div class="bandcamp-widget">
+      <iframe style="border: 0; width: 350px; height: 470px;" src="https://bandcamp.com/EmbeddedPlayer/album=4050506119/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/" seamless><a href="https://those-feels-from-the-ville-adb.bandcamp.com/album/those-feels-from-the-ville">Those Feels from The Ville by A.D.B</a></iframe>
+    </div>
+    <a class="download-button" href="https://those-feels-from-the-ville-adb.bandcamp.com/album/those-feels-from-the-ville" target="_blank">🔒 Pre-Order Now on Bandcamp</a>
+  </div>
+</body>
+</html>
